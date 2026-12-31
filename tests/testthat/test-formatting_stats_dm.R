@@ -1,5 +1,6 @@
-# PRINT FUNCTIONS ---------------------------------------------------------
+skip_if(getRversion() < "4.6.0")
 
+# PRINT FUNCTIONS ---------------------------------------------------------
 test_that("print.stats_dm works as expected", {
   some_stats <- calc_stats(
     dmc_dummy,
