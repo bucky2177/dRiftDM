@@ -189,9 +189,11 @@ export(unpack_traces)
 importFrom(Rcpp,sourceCpp)
 importFrom(Rdpack,reprompt)
 importFrom(lifecycle,deprecated)
-importFrom(stats,AIC)
-importFrom(stats,BIC)
-importFrom(stats,coef)
-importFrom(stats,logLik)
-importFrom(stats,nobs)
+importFrom(stats,
+  AIC,
+  BIC,
+  coef,
+  logLik,
+  nobs
+)
 useDynLib(dRiftDM, .registration = TRUE)

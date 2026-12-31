@@ -75,13 +75,14 @@ END_RCPP
 }
 
 static const R_CallMethodDef CallEntries[] = {
-    {"_dRiftDM_cpp_imzero", (DL_FUNC) &_dRiftDM_cpp_imzero, 10},
-    {"_dRiftDM_cpp_kfe_ada", (DL_FUNC) &_dRiftDM_cpp_kfe_ada, 12},
-    {"_dRiftDM_cpp_kfe_ada_fixed_mu_b", (DL_FUNC) &_dRiftDM_cpp_kfe_ada_fixed_mu_b, 11},
+    {"_dRiftDM_cpp_imzero", (DL_FUNC) (RCPP_FUNC) &_dRiftDM_cpp_imzero, 10},
+    {"_dRiftDM_cpp_kfe_ada", (DL_FUNC) (RCPP_FUNC) &_dRiftDM_cpp_kfe_ada, 12},
+    {"_dRiftDM_cpp_kfe_ada_fixed_mu_b", (DL_FUNC) (RCPP_FUNC) &_dRiftDM_cpp_kfe_ada_fixed_mu_b, 11},
     {NULL, NULL, 0}
 };
 
 RcppExport void R_init_dRiftDM(DllInfo *dll) {
     R_registerRoutines(dll, NULL, CallEntries, NULL, NULL);
     R_useDynamicSymbols(dll, FALSE);
+    R_forceSymbols(dll, TRUE);
 }

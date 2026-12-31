@@ -1,7 +1,10 @@
-# dRiftDM (development version)
 
-# dRiftDM 0.3.2
+# dRiftDM 0.3.3
 
+## Minor 
+
+- Avoid negative standard deviations when drawing lower level parameters during
+hierarchical Bayesian estimation.
 
 # dRiftDM 0.3.2
 

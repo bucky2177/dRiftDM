@@ -79,7 +79,6 @@ cost_function(a_model) <- "rmse"
 out <- estimate_dm(a_model, verbose = 0, messaging = FALSE)
 # -> the model was estimated using the RMSE statistic
 
-
 }
 \seealso{
 \code{\link[=drift_dm]{drift_dm()}}, \code{\link[=re_evaluate_model]{re_evaluate_model()}}

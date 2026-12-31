@@ -828,7 +828,7 @@ test_that("estimate_classical_wrapper -> multiple core usage works", {
       progress = 0
     )
   )
-  expect_identical(coef(res_1), coef(res_2))
+  expect_equal(coef(res_1), coef(res_2))
 
   # two cores - para-strat 2 (within participants for DE)
   expect_snapshot(

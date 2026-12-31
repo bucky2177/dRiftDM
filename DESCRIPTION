@@ -1,7 +1,7 @@
 Type: Package
 Package: dRiftDM
 Title: Estimating (Time-Dependent) Drift Diffusion Models
-Version: 0.3.2.9000
+Version: 0.3.3
 Authors@R: c(
     person("Valentin", "Koob", 
     email = "v.koob@web.de",
@@ -44,4 +44,4 @@ VignetteBuilder: knitr
 RdMacros: Rdpack
 URL: https://github.com/bucky2177/dRiftDM, https://bucky2177.github.io/dRiftDM/
 BugReports: https://github.com/bucky2177/dRiftDM/issues
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.2
