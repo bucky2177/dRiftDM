@@ -99,5 +99,4 @@ cost_value(a_model)
 cost_function(a_model) <- "rmse"
 out <- estimate_dm(a_model, verbose = 0, messaging = FALSE)
 # -> the model was estimated using the RMSE statistic
-
 ```

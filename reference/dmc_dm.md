@@ -138,5 +138,4 @@ coef(my_model)["a"] <- 1.9
 # calculating the drift rate for a != 2, just use ...
 ddm_opts(my_model) <- 0.0001 # ==> t_vec + 0.0001
 ddm_opts(my_model) <- NULL # default ==> t_vec + 0.001
-
 ```
